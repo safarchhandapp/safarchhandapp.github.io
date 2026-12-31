@@ -1,0 +1,17 @@
+name: Publish Android app
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsSL -o safar-chhand.apk https://expo.dev/artifacts/eas/2R_Ay1jsChFZgunn1joomr553VVEtkh83rsR5fGfulk.apk
+          echo "311310d6b18192f792210f7d4f5e23e3979d4517b7a36d028ce582253efd36bd  safar-chhand.apk" | sha256sum -c
+          gh release create v1 safar-chhand.apk --repo "$GITHUB_REPOSITORY" --target main --title "Safar Chhand for Android" --notes "Install steps: https://safarchhandapp.github.io"
+        env:
+          GH_TOKEN: ${{ github.token }}
