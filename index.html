@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safar Chhand app</title>
+<meta name="description" content="Your whole safar on your phone: the day plan, maps, contacts and tips from Safar Chhand.">
+<meta name="theme-color" content="#06444A">
+<meta property="og:title" content="Safar Chhand app">
+<meta property="og:description" content="Your whole safar on your phone: the day plan, maps, contacts and tips from Safar Chhand.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<body>
+<div class="hero"><div>
+<section>
+<img class="lockup" src="assets/lockup.png" alt="Safar Chhand. Safar karo, suffer nahi">
+<h1>Your whole safar, on your phone</h1>
+<p>Day plan, maps, food, contacts and reminders. It works without internet once your safar is saved.</p>
+<div class="get">
+<a class="btn" id="android">Android: coming soon</a>
+<a class="btn two" id="iphone">iPhone: coming soon</a>
+</div>
+<p class="soft">Free. In English, मराठी and हिन्दी.</p>
+</section>
+<img class="shot" src="assets/shot.jpg" width="640" height="1040" alt="The app showing a safar with its map">
+</div></div>
+<main>
+<h2 style="margin-top:0">Open your safar</h2>
+<ol>
+<li>Install the app and open it.</li>
+<li>Tap <b>I have a safar code</b> and type the 6-character code from your organiser.</li>
+<li>No code yet? Tap <b>Continue as guest</b> to see upcoming safars.</li>
+</ol>
+<h2 id="android-help">Installing on Android</h2>
+<ol>
+<li>Tap the Android button above. The file <b>safar-chhand.apk</b> downloads.</li>
+<li>Open it from your notifications or the Downloads folder.</li>
+<li>If your phone asks, allow installs from your browser. You can turn this off again later.</li>
+<li>Tap <b>Install</b>. If Play Protect offers to scan the app, let it.</li>
+</ol>
+<p>Only install the app from this page. When there is a new version, download it here again. Your safar stays on the phone.</p>
+<h2>Need help?</h2>
+<p>Message us on <a href="https://wa.me/919561965967">WhatsApp +91 95619 65967</a>, or see <a href="support.html">Help</a>.</p>
+</main>
+<footer><div><a href="./">Download</a><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a><a href="delete.html">Delete my details</a><a href="terms.html">Terms</a><a href="https://www.safarchhand.com/">safarchhand.com</a></div></footer>
+<script>
+// Paste the two links here when they are ready. Empty means "coming soon".
+const ANDROID = ''
+const IPHONE = ''
+for (const [id, url, text] of [['android', ANDROID, 'Download for Android'], ['iphone', IPHONE, 'Get it on the App Store']])
+  if (url) { const a = document.getElementById(id); a.href = url; a.textContent = text }
+</script>
+</body>
+</html>
